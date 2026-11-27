@@ -1,0 +1,5 @@
+services:
+  mise-builder:
+    build: .
+    volumes:
+      - ./:/output
