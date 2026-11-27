@@ -1,0 +1,13 @@
+# Mise configuration for airgap environment
+
+[tools]
+zoxide = "latest"
+fd = "latest"
+ripgrep = "latest"
+bat = "latest"
+lazygit = "latest"
+fzf = "latest"
+kubectx = "latest"
+k9s = "latest"
+"github:docker/compose" = "latest"
+"aqua:fish-shell/fish-shell" = "latest"
